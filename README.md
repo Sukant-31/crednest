@@ -6,7 +6,7 @@ CredNest is an alternative-credit platform for thin-file borrowers. It combines 
 
 - **Flutter app** for onboarding, consent flows, credit insights, quizzes, and loan journeys.
 - **Node.js API gateway** for authentication, consent orchestration, Account Aggregator/GST/DigiLocker integrations, scoring, ledgers, and OCEN lending workflows.
-- **FastAPI ML service** with alternative-credit scoring, narration classification, seasonal-income, psychometric, ensemble-risk, and NPA early-warning models.
+- **FastAPI ML service** with alternative-credit scoring, narration classification, seasonal-income, psychometric, ensemble-risk, and-NPA- early-warning models.
 - **Local infrastructure** for PostgreSQL, MongoDB, Redis, Kafka, and the application services through Docker Compose.
 
 ## Repository layout
