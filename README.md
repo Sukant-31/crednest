@@ -121,6 +121,6 @@ See [docs/api-spec.md](docs/api-spec.md) and [backend/api-gateway/docs/api-spec.
 - Mock integrations are intended for local development only.
 - Review consent, data-retention, encryption, and audit requirements before production use.
 
-## Project status
+## Project_status
 
 CredNest is under active development and should be treated as a prototype until its security, compliance, model validation, and production deployment controls have been independently reviewed.
