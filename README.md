@@ -46,7 +46,6 @@ mobile/
 
 The API gateway is available at `http://localhost:3000`, and the ML service is available at `http://localhost:8001`. Check them with:
 
-
 ```bash
 curl http://localhost:3000/health
 curl http://localhost:8001/health
