@@ -46,6 +46,7 @@ mobile/
 
 The API gateway is available at `http://localhost:3000`, and the ML service is available at `http://localhost:8001`. Check them with:
 
+
 ```bash
 curl http://localhost:3000/health
 curl http://localhost:8001/health
@@ -121,6 +122,6 @@ See [docs/api-spec.md](docs/api-spec.md) and [backend/api-gateway/docs/api-spec.
 - Mock integrations are intended for local development only.
 - Review consent, data-retention, encryption, and audit requirements before production use.
 
-## Project_status
+## Project status
 
 CredNest is under active development and should be treated as a prototype until its security, compliance, model validation, and production deployment controls have been independently reviewed.
